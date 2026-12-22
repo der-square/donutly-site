@@ -1,6 +1,198 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Donutly</title><link rel="stylesheet" href="style.css"></head><body><main>
-<h1>Donutly</h1>
-<p class="meta">A calm money app that tells you how much you can spend each day. 一個告訴你每日可以花多少錢的簡潔記帳 app。</p>
-<nav><a href="privacy.html">Privacy Policy 私隱政策</a><a href="terms.html">Terms of Use 使用條款</a></nav>
-<p>Support 支援：<a href="mailto:littlesquare000@gmail.com">littlesquare000@gmail.com</a></p>
-</main></body></html>
+<!doctype html>
+<html lang="en-GB" data-symbol="£">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Donutly: know what you can spend today</title>
+<meta name="description" content="Donutly shows one number: how much you can spend today, so your money lasts until your next income. A daily budget app for iPhone.">
+<meta name="apple-itunes-app" content="app-id=6820648620">
+<meta name="theme-color" content="#fff5f7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#161214" media="(prefers-color-scheme:dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://der-square.github.io/donutly-site/">
+<link rel="alternate" hreflang="en" href="https://der-square.github.io/donutly-site/">
+<link rel="alternate" hreflang="zh-Hant" href="https://der-square.github.io/donutly-site/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://der-square.github.io/donutly-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Donutly: know what you can spend today">
+<meta property="og:description" content="Donutly shows one number: how much you can spend today, so your money lasts until your next income. A daily budget app for iPhone.">
+<meta property="og:url" content="https://der-square.github.io/donutly-site/">
+<meta property="og:image" content="https://der-square.github.io/donutly-site/img/share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/ring.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.classList.add('js');setTimeout(()=>{const r=document.documentElement;'ready'in r.dataset||r.classList.remove('js')},4000)</script>
+<script src="home.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="./"><img src="img/ring.svg" alt="" width="24" height="24">Donutly</a>
+  <a class="lang" href="zh.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  <a class="btn btn-s" href="https://apps.apple.com/gb/app/donutly/id6820648620" data-store>Get the app</a>
+</nav>
+
+<main id="main">
+  <header class="hero">
+    <h1>Make your money last.</h1>
+    <p class="lead">Donutly shows one number: how much you can spend today, so your money lasts until your next income.</p>
+    <div class="actions">
+      <a class="btn" href="https://apps.apple.com/gb/app/donutly/id6820648620" data-store>Download for iPhone</a>
+      <a class="more" href="#day">See how it works</a>
+    </div>
+    <div class="scene">
+      <svg class="halo" viewBox="147 147 730 730" aria-hidden="true"><path pathLength="1" d="M 777 460.5 A 270 270 0 1 1 512 242"/></svg>
+      <div class="phone" data-drift="-0.05">
+        <div class="bezel">
+          <picture>
+            <source type="image/avif" srcset="img/today-en-400.avif 400w, img/today-en-800.avif 800w" sizes="(max-width:940px) 236px, (max-width:1270px) 25vw, 318px">
+            <img src="img/today-en-800.webp" srcset="img/today-en-400.webp 400w, img/today-en-800.webp 800w" sizes="(max-width:940px) 236px, (max-width:1270px) 25vw, 318px" width="800" height="1738" alt="Donutly’s Today screen: £28.02 left today, of £31.12." fetchpriority="high">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="day" id="day">
+    <div class="day-head"><h2 class="reveal">One number, all day.</h2></div>
+    <div class="day-grid">
+      <div class="stage" aria-hidden="true" data-day='{"allowance":3112,"tomorrow":2952,"spends":[310,740,280,4500]}' data-left="left today" data-over="over today" data-of="of {x}" data-over-by="Over by {x}" data-ok="On track">
+        <div class="dial">
+          <svg viewBox="0 0 220 220"><circle class="rail" cx="110" cy="110" r="100"/><circle class="arc" cx="110" cy="110" r="100" pathLength="1"/></svg>
+          <div class="read num"><b>£31.12</b><span class="lbl">left today</span><span class="tot">of £31.12</span></div>
+        </div>
+        <div class="pill num">On track</div>
+        <ul class="log num"><li>Coffee £3.10</li><li>Lunch £7.40</li><li>Bus £2.80</li><li>Night out £45.00</li></ul>
+      </div>
+      <ol class="steps">
+        <li><h3>You wake up to £31.12.</h3><p class="lead">That’s today’s share of your money, after bills and savings are set aside.</p></li>
+        <li><h3>Coffee, lunch, the bus.</h3><p class="lead">Log each one in seconds. The ring gets shorter as you spend.</p></li>
+        <li><h3>Then a big night out.</h3><p class="lead">You’re £27.18 over today. It happens.</p></li>
+        <li><h3>Tomorrow adjusts.</h3><p class="lead">Spread it out and each day drops a little, to £29.52, so you still finish on track. Prefer just a warning? That’s your choice too.</p></li>
+      </ol>
+    </div>
+    <p class="small">Example: 18 days until the next income.</p>
+  </section>
+
+  <section class="gallery">
+    <div class="gallery-head">
+      <h2 class="reveal" id="gal">Quick to use, every day.</h2>
+      <div class="arrows" hidden>
+        <button type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="rail-x" role="region" aria-labelledby="gal" tabindex="0">
+      <article class="card reveal" style="--tone:#ffd84d;--i:0">
+        <h3>Log it in seconds</h3>
+        <p>The keypad is a calculator, so splitting the bill is part of typing it in.</p>
+        <div class="phone"><div class="bezel">
+          <picture>
+            <source type="image/avif" srcset="img/add-en-400.avif 400w, img/add-en-800.avif 800w" sizes="(max-width:490px) 48vw, 252px">
+            <img src="img/add-en-800.webp" srcset="img/add-en-400.webp 400w, img/add-en-800.webp 800w" sizes="(max-width:490px) 48vw, 252px" width="800" height="1738" alt="Adding an expense: 12.50 plus 3.20 makes £15.70." loading="lazy" decoding="async">
+          </picture>
+        </div></div>
+      </article>
+      <article class="card reveal" style="--tone:#62e0c6;--i:1">
+        <h3>Spot your spendy days</h3>
+        <p>Every day’s total on one calendar. Red means you went over.</p>
+        <div class="phone"><div class="bezel">
+          <picture>
+            <source type="image/avif" srcset="img/calendar-en-400.avif 400w, img/calendar-en-800.avif 800w" sizes="(max-width:490px) 48vw, 252px">
+            <img src="img/calendar-en-800.webp" srcset="img/calendar-en-400.webp 400w, img/calendar-en-800.webp 800w" sizes="(max-width:490px) 48vw, 252px" width="800" height="1738" alt="Calendar for October with a total under each day." loading="lazy" decoding="async">
+          </picture>
+        </div></div>
+      </article>
+      <article class="card light reveal" style="--tone:#5b3fd6;--i:2">
+        <h3>Rent? Sorted.</h3>
+        <p>Bills are set aside before you spend, then logged on the day they’re due.</p>
+        <div class="phone"><div class="bezel">
+          <picture>
+            <source type="image/avif" srcset="img/plan-en-400.avif 400w, img/plan-en-800.avif 800w" sizes="(max-width:490px) 48vw, 252px">
+            <img src="img/plan-en-800.webp" srcset="img/plan-en-400.webp 400w, img/plan-en-800.webp 800w" sizes="(max-width:490px) 48vw, 252px" width="800" height="1738" alt="Plan screen listing savings, period and three bills." loading="lazy" decoding="async">
+          </picture>
+        </div></div>
+      </article>
+      <article class="card reveal" style="--tone:#ffc9d6;--i:3">
+        <h3>Find any payment</h3>
+        <p>Search everything you’ve logged, grouped by day.</p>
+        <div class="phone"><div class="bezel">
+          <picture>
+            <source type="image/avif" srcset="img/history-en-400.avif 400w, img/history-en-800.avif 800w" sizes="(max-width:490px) 48vw, 252px">
+            <img src="img/history-en-800.webp" srcset="img/history-en-400.webp 400w, img/history-en-800.webp 800w" sizes="(max-width:490px) 48vw, 252px" width="800" height="1738" alt="History screen with payments grouped by day." loading="lazy" decoding="async">
+          </picture>
+        </div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="calc" aria-labelledby="calc">
+    <div class="calc-grid">
+      <div>
+        <h2 class="reveal" id="calc">However you get paid.</h2>
+        <p class="lead reveal" style="--i:1">Weekly, monthly, by term or your own dates. Try it with your numbers.</p>
+        <form>
+          <div>
+            <label class="label" for="amount">I have <span class="have num">£600</span></label>
+            <input type="range" id="amount" min="50" max="3000" step="10" value="600">
+          </div>
+          <fieldset>
+            <legend class="label">It has to last</legend>
+            <div class="pills">
+              <label><input type="radio" name="cycle" value="7"><span>1 week</span></label>
+              <label><input type="radio" name="cycle" value="14"><span>2 weeks</span></label>
+              <label><input type="radio" name="cycle" value="28"><span>4 weeks</span></label>
+              <label><input type="radio" name="cycle" value="31" checked><span>A month</span></label>
+              <label><input type="radio" name="cycle" value="77"><span>A term</span></label>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+      <div class="answer">
+        <output class="num" for="amount">£19.35</output>
+        <p class="lead per" data-text="a day, for {n} days">a day, for 31 days</p>
+        <p class="small">A quick estimate. The app also takes off your bills and savings.</p>
+        <div class="days" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="private">
+    <h2><span class="w">No</span> <span class="w">account.</span> <span class="w">No</span> <span class="w">bank</span> <span class="w">login.</span> <span class="w">The</span> <span class="w">money</span> <span class="w">you</span> <span class="w">log</span> <span class="w">stays</span> <span class="w">on</span> <span class="w">your</span> <span class="w">iPhone,</span> <span class="w">and</span> <span class="w">we</span> <span class="w">can’t</span> <span class="w">see</span> <span class="w">it.</span></h2>
+    <p class="lead reveal">Some data is still used for purchases and other services. The <a href="privacy.html">privacy policy</a> explains exactly what.</p>
+  </section>
+
+  <section class="plans" aria-labelledby="plans">
+    <h2 class="reveal" id="plans">Free to use. Pro if you want more.</h2>
+    <div class="plan-grid">
+      <div class="reveal"><h3>Free</h3><ul><li>Your daily amount, for any pay cycle</li><li>Calendar and searchable history</li><li>Up to 3 bills, logged for you</li><li>Save a fixed amount each period</li><li>CSV export</li></ul></div>
+      <div class="reveal" style="--i:1"><h3>Donutly Pro</h3><ul><li>Save by percentage or towards a goal</li><li>Unlimited bills</li><li>Your own categories</li><li>Excel report export</li><li>Face ID lock</li></ul></div>
+    </div>
+    <p class="small">Pro is an optional monthly or yearly subscription that renews automatically until you cancel. Prices are shown in the app. Cancel any time in Settings › Apple ID › Subscriptions.</p>
+  </section>
+
+  <section class="close">
+    <svg class="ring" viewBox="147 147 730 730" aria-hidden="true"><path pathLength="1" d="M 777 460.5 A 270 270 0 1 1 512 242"/></svg>
+    <h2>See today’s number.</h2>
+    <div class="actions"><a class="btn" href="https://apps.apple.com/gb/app/donutly/id6820648620" data-store>Download for iPhone</a></div>
+    <p class="small">For iPhone with iOS 16.4 or later. Available in the UK, Hong Kong and Taiwan.</p>
+  </section>
+</main>
+
+<footer>
+  <nav aria-label="Links"><ul>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="mailto:littlesquare000@gmail.com">Support</a></li>
+    <li><a href="https://www.instagram.com/donutly.official/">Instagram</a></li>
+    <li><a href="https://www.tiktok.com/@donutly.official">TikTok</a></li>
+    <li><a href="https://www.youtube.com/@DonutlyApp">YouTube</a></li>
+  </ul></nav>
+  <p>Donutly is a budgeting aid, not financial advice.</p>
+</footer>
+</body>
+</html>
